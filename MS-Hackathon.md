@@ -46,3 +46,11 @@ To implement:
     - *Request routing rules
     - Web application firewall configuration
     - Diagnostics settings
+
+Project
+=======
+
+* Application Gateway - ARM resource (Eugene)
+* Application Gateway - builder DSL
+* AKS ingress application gateway ARM resource change (new profile + JSON model)
+* AKS ingress application gateway builder (DSL)
