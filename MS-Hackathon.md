@@ -51,6 +51,6 @@ Project
 =======
 
 * Application Gateway - ARM resource (Eugene)
-* Application Gateway - builder DSL
+* Application Gateway - builder DSL (Weronika)
 * AKS ingress application gateway ARM resource change (new profile + JSON model)
 * AKS ingress application gateway builder (DSL)
